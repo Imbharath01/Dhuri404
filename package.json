@@ -1,0 +1,16 @@
+{
+  "name": "dhuri-404",
+  "version": "1.0.0",
+  "description": "Custom creative 404 pages with true HTTP 404 status routing for Render",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
